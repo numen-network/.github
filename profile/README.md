@@ -19,7 +19,7 @@ Our mission is to enable the identification, verification and on-chain registrat
 
 ## Build With Us
 
-Numen is open source and open to everyone.
+**Numen is open source and open to everyone.**
 
 We welcome developers, researchers and anyone passionate about blockchain, computational geometry and decentralized technologies.
 
@@ -31,8 +31,8 @@ Explore open tasks, report bugs, propose ideas or contribute directly to our rep
 
 **Open Technology. Open Development. Open Participation.**
 
-[X](https://x.com/NumenOnchain) ·
-[Telegram](https://t.me/numen_network)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/NumenOnchain)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/numen_network)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ajPKdvrvJK)
 
 </div>
-
