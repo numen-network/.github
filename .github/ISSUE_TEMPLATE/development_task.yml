@@ -1,22 +1,15 @@
 name: Development Task
-description: Create a development task for Numen Network.
+description: Suggest a development task for Numen Network.
 title: "[Task]: "
 labels: ["enhancement"]
 
 body:
   - type: textarea
-    id: objective
+    id: description
     attributes:
-      label: Objective
-      description: What should be developed or improved?
-    validations:
-      required: true
-
-  - type: textarea
-    id: scope
-    attributes:
-      label: Technical Scope
-      description: Describe the implementation requirements.
+      label: Task Description
+      description: Describe what should be developed or improved.
+      placeholder: Explain the objective and technical scope of the task.
     validations:
       required: true
 
@@ -24,18 +17,17 @@ body:
     id: acceptance
     attributes:
       label: Acceptance Criteria
-      description: Define when this task can be considered complete.
+      description: Define when the task can be considered complete.
+      placeholder: |
+        - [ ] Requirement 1
+        - [ ] Requirement 2
     validations:
-      required: true
-
-  - type: input
-    id: skills
-    attributes:
-      label: Relevant Skills
-      placeholder: Rust, TypeScript, Go, WebGPU, etc.
+      required: false
 
   - type: textarea
-    id: references
+    id: additional
     attributes:
       label: Additional Information
-      description: Related issues, documentation, or technical references.
+      description: Optional technical details, relevant skills, repositories, or references.
+    validations:
+      required: false
