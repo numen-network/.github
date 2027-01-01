@@ -21,11 +21,13 @@ Our mission is to enable the identification, verification and on-chain registrat
 
 **Numen is open source and open to everyone.**
 
-We welcome developers, researchers and anyone passionate about blockchain, computational geometry and decentralized technologies.
+We welcome developers, researchers and contributors from around the world.
 
 Explore open tasks, report bugs, propose ideas or contribute directly to our repositories.
 
-[![Development Portal](https://img.shields.io/badge/Development_Portal-Contribute-8250DF?style=for-the-badge&logo=github)](https://github.com/orgs/numen-network/projects/3)
+[![Development Portal](https://img.shields.io/badge/DEVELOPMENT_PORTAL-CONTRIBUTE-8250df?style=for-the-badge&logo=github)](https://github.com/orgs/numen-network/projects/3)
+
+[Report a Bug](https://github.com/numen-network/.github/issues/new?template=bug_report.yml) · [Propose an Idea](https://github.com/numen-network/.github/issues/new?template=feature_proposal.yml) · [Suggest a Task](https://github.com/numen-network/.github/issues/new?template=development_task.yml)
 
 ---
 
